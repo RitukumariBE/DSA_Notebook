@@ -1,6 +1,8 @@
 #include<iostream>
+#include<vector>
 using namespace std ;
-void change(int y[]){
+
+void change(int y[]){ // Pass by Value
     y[0] = 20 ;
 }
 
